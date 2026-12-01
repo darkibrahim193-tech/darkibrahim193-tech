@@ -25,6 +25,24 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 ## My Tools
 
 - [SSL-INSPECTOR](https://github.com/darkibrahim193-tech/ssl-inspector) — Professional SSL/TLS certificate checker for security researchers and bug hunters.
+- [PHISH-GUARD](https://github.com/darkibrahim193-tech/phish_guard) — Phishing URL detector and brand-impersonation checker.
+- [DARK IBRAHIM Base64 Toolkit](https://github.com/darkibrahim193-tech/dark_ibrahim_b64) — Base64 encoder/decoder toolkit.
+- [DARK-JWT-INSPECTOR](https://github.com/darkibrahim193-tech/DARK-JWT-INSPECTOR) — JSON Web Token inspector and vulnerability checker.
+- [DARK RECON SUITE](https://github.com/darkibrahim193-tech/dark_recon_suite) — Passive reconnaissance toolkit.
+- [DARK NETWORK SCANNER](https://github.com/darkibrahim193-tech/dark_network_scanner) — Network scanner and host discovery tool.
+- [DARK PROMPT STUDIO](https://github.com/darkibrahim193-tech/dark_prompt_studio) — AI prompt studio for security workflows.
+- [DARK IBRAHIM Bug Bounty Toolkit](https://github.com/darkibrahim193-tech/dark-ibrahim-toolkit) — Bug bounty hunting toolkit.
+- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework with 20 modules.
+- [DARK IBRAHIM INSTA EYE](https://github.com/darkibrahim193-tech/dark-ibrahim-insta-eye) — Instagram OSINT tool.
+- [DARK IBRAHIM RECON SUITE Installer](https://github.com/darkibrahim193-tech/dark-ibrahim-recon-suite) — Kali/Ubuntu installer for the recon suite.
+- [DARK HTTP SECURITY HEADERS SCANNER](https://github.com/darkibrahim193-tech/dark-http-headers-scanner) — Web dashboard that scores website security headers.
+- [DARK IBRAHIM HTTP SECURITY HEADERS SCANNER (CLI)](https://github.com/darkibrahim193-tech/dark-ibrahim-http-headers-scanner) — Terminal scanner for website security headers.
+- [DARK IBRAHIM CORS MISCONFIGURATION CHECKER](https://github.com/darkibrahim193-tech/dark-ibrahim-cors-checker) — CORS misconfiguration checker.
+- [DARK CORS INSPECTOR](https://github.com/darkibrahim193-tech/dark-cors-inspector) — Full CORS misconfiguration inspector.
+- [Cookie Flags Analyzer](https://github.com/darkibrahim193-tech/dark-cookie-flags-analyzer) — Cookie security flags analyzer (Secure, HttpOnly, SameSite).
+- [Subdomain Enumerator](https://github.com/darkibrahim193-tech/dark-subdomain-enumerator) — Passive subdomain enumeration via certificate transparency logs.
+- [DARK IBRAHIM SECURITY SUITE](https://github.com/darkibrahim193-tech/dark-ibrahim-security-suite) — All 17 tools in one software: terminal menu + web dashboard.
+- [DARK DNS SECURITY CHECKER](https://github.com/darkibrahim193-tech/dark-dns-security-checker) — SPF, DKIM and DMARC email security checker.
 
 ## Certifications
 
