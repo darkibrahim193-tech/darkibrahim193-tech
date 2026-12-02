@@ -32,7 +32,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK NETWORK SCANNER](https://github.com/darkibrahim193-tech/dark_network_scanner) — Network scanner and host discovery tool.
 - [DARK PROMPT STUDIO](https://github.com/darkibrahim193-tech/dark_prompt_studio) — AI prompt studio for security workflows.
 - [DARK IBRAHIM Bug Bounty Toolkit](https://github.com/darkibrahim193-tech/dark-ibrahim-toolkit) — Bug bounty hunting toolkit.
-- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework with 20 modules.
+- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v5.0.2 with 25 tools and 350 automated tests.
 - [DARK IBRAHIM INSTA EYE](https://github.com/darkibrahim193-tech/dark-ibrahim-insta-eye) — Instagram OSINT tool.
 - [DARK IBRAHIM RECON SUITE Installer](https://github.com/darkibrahim193-tech/dark-ibrahim-recon-suite) — Kali/Ubuntu installer for the recon suite.
 - [DARK HTTP SECURITY HEADERS SCANNER](https://github.com/darkibrahim193-tech/dark-http-headers-scanner) — Web dashboard that scores website security headers.
