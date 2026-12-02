@@ -7,13 +7,11 @@
 **Cyber Security Expert & Bug Hunter**
 
 [![GitHub](https://img.shields.io/badge/GitHub-darkibrahim193--tech-black?logo=github)](https://github.com/darkibrahim193-tech)
-[![Facebook](https://img.shields.io/badge/Facebook-DARK%20IBRAHIM-blue?logo=facebook)](https://www.facebook.com/profile.php?id=61580661413217)
 
 ```
 Developer : DARK IBRAHIM
 Title     : Cyber Security Expert & Bug Hunter
 GitHub    : https://github.com/darkibrahim193-tech
-Facebook  : https://www.facebook.com/profile.php?id=61580661413217
 ```
 
 </div>
@@ -43,6 +41,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [Subdomain Enumerator](https://github.com/darkibrahim193-tech/dark-subdomain-enumerator) — Passive subdomain enumeration via certificate transparency logs.
 - [DARK IBRAHIM SECURITY SUITE](https://github.com/darkibrahim193-tech/dark-ibrahim-security-suite) — All 17 tools in one software: terminal menu + web dashboard.
 - [DARK DNS SECURITY CHECKER](https://github.com/darkibrahim193-tech/dark-dns-security-checker) — SPF, DKIM and DMARC email security checker.
+- [PHISHING EMAIL HEADER ANALYZER](https://github.com/darkibrahim193-tech/dark-phishing-email-header-analyzer) — Email header phishing analyzer: scores headers 0–100 (v2.0.2).
 
 ## Certifications
 
@@ -58,6 +57,6 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 
 **DARK IBRAHIM — WE DEFEND, NOT DESTROY**
 
-GitHub: https://github.com/darkibrahim193-tech | Facebook: https://www.facebook.com/profile.php?id=61580661413217
+GitHub: https://github.com/darkibrahim193-tech
 
 </div>
