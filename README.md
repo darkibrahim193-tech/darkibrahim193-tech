@@ -44,6 +44,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [PHISHING EMAIL HEADER ANALYZER](https://github.com/darkibrahim193-tech/dark-phishing-email-header-analyzer) — Email header phishing analyzer: scores headers 0–100 (v2.0.2).
 - [DARK PHOTO METADATA OSINT](https://github.com/darkibrahim193-tech/dark-photo-metadata-osint) — Photo metadata (EXIF/GPS) reader with privacy risk scoring.
 - [PhishGuard AI](https://github.com/darkibrahim193-tech/phishguard-ai) — Bengali + English phishing detection for messages and links, offline with explainable risk scoring (v3.0.5).
+- [DARK SECRET SCANNER](https://github.com/darkibrahim193-tech/dark-secret-scanner) — Rust secret scanner for .env, API keys and tokens with Bengali + Banglish comment detection and Bangladesh payment patterns; 86 rules, benchmarked 51/51 vs gitleaks 36/51 on our test corpus (v3.0.7).
 
 ## Certifications
 
