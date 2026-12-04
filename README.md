@@ -30,7 +30,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK NETWORK SCANNER](https://github.com/darkibrahim193-tech/dark_network_scanner) — Network scanner and host discovery tool.
 - [DARK PROMPT STUDIO](https://github.com/darkibrahim193-tech/dark_prompt_studio) — AI prompt studio for security workflows.
 - [DARK IBRAHIM Bug Bounty Toolkit](https://github.com/darkibrahim193-tech/dark-ibrahim-toolkit) — Bug bounty hunting toolkit.
-- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v5.0.2 with 25 tools and 350 automated tests.
+- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v7.9.0 with 41 tools and 680 automated tests.
 - [DARK IBRAHIM INSTA EYE](https://github.com/darkibrahim193-tech/dark-ibrahim-insta-eye) — Instagram OSINT tool.
 - [DARK IBRAHIM RECON SUITE Installer](https://github.com/darkibrahim193-tech/dark-ibrahim-recon-suite) — Kali/Ubuntu installer for the recon suite.
 - [DARK HTTP SECURITY HEADERS SCANNER](https://github.com/darkibrahim193-tech/dark-http-headers-scanner) — Web dashboard that scores website security headers.
@@ -42,6 +42,8 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK IBRAHIM SECURITY SUITE](https://github.com/darkibrahim193-tech/dark-ibrahim-security-suite) — All 17 tools in one software: terminal menu + web dashboard.
 - [DARK DNS SECURITY CHECKER](https://github.com/darkibrahim193-tech/dark-dns-security-checker) — SPF, DKIM and DMARC email security checker.
 - [PHISHING EMAIL HEADER ANALYZER](https://github.com/darkibrahim193-tech/dark-phishing-email-header-analyzer) — Email header phishing analyzer: scores headers 0–100 (v2.0.2).
+- [DARK PHOTO METADATA OSINT](https://github.com/darkibrahim193-tech/dark-photo-metadata-osint) — Photo metadata (EXIF/GPS) reader with privacy risk scoring.
+- [PhishGuard AI](https://github.com/darkibrahim193-tech/phishguard-ai) — Bengali + English phishing detection for messages and links, offline with explainable risk scoring (v3.0.5).
 
 ## Certifications
 
