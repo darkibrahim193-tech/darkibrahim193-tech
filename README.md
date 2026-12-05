@@ -45,7 +45,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK PHOTO METADATA OSINT](https://github.com/darkibrahim193-tech/dark-photo-metadata-osint) — Photo metadata (EXIF/GPS) reader with privacy risk scoring.
 - [PhishGuard AI](https://github.com/darkibrahim193-tech/phishguard-ai) — Bengali + English phishing detection for messages and links, offline with explainable risk scoring (v3.0.5).
 - [DARK SECRET SCANNER](https://github.com/darkibrahim193-tech/dark-secret-scanner) — Rust secret scanner for .env, API keys and tokens with Bengali + Banglish comment detection and Bangladesh payment patterns; 86 rules, benchmarked 51/51 vs gitleaks 36/51 on our test corpus (v3.0.7).
-- [WiFi-HomeGuard](https://github.com/darkibrahim193-tech/wifi-homeguard) — Home router security checker: dangerous open ports, router brand fingerprinting (20 brands), connected/unknown-device alerts, DNS and local WiFi password strength with a transparent 0–100 score; 68 tests passed (v3.0.0).
+- [WiFi-HomeGuard](https://github.com/darkibrahim193-tech/wifi-homeguard) — Home router security checker: dangerous open ports, HTTPS admin check, router brand fingerprinting (20 brands), connected/unknown-device alerts, watch mode, passive mDNS, IPv6 exposure, DNS and local WiFi password strength with a transparent 0–100 score; Android/Termux fallbacks; 120 tests passed (v3.2.0).
 - [DARKTEX](https://github.com/darkibrahim193-tech/darktex) — AI Hijack Shield + target analysis: prompt-injection / booby-trap detection, headers, cookies and TLS checks with a 0–100 risk score; offline smart-scoring (not cloud AI), authorized safe/deep modes, 53 tests passed (v4.0.8).
 
 ## Certifications
