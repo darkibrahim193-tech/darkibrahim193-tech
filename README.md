@@ -36,7 +36,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK NETWORK SCANNER](https://github.com/darkibrahim193-tech/dark_network_scanner) — Network scanner and host discovery tool.
 - [DARK PROMPT STUDIO](https://github.com/darkibrahim193-tech/dark_prompt_studio) — AI prompt studio for security workflows.
 - [DARK IBRAHIM Bug Bounty Toolkit](https://github.com/darkibrahim193-tech/dark-ibrahim-toolkit) — Bug bounty hunting toolkit.
-- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v7.9.0 with 41 tools and 680 automated tests.
+- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v7.9.0 with 41 tools and 801 automated tests — APK cryptographic signature verification (v1/v2/v3/v3.1), full AXML binary manifest parser, SSRF connection pinning.
 - [DARK IBRAHIM INSTA EYE](https://github.com/darkibrahim193-tech/dark-ibrahim-insta-eye) — Instagram OSINT tool.
 - [DARK IBRAHIM RECON SUITE Installer](https://github.com/darkibrahim193-tech/dark-ibrahim-recon-suite) — Kali/Ubuntu installer for the recon suite.
 - [DARK HTTP SECURITY HEADERS SCANNER](https://github.com/darkibrahim193-tech/dark-http-headers-scanner) — Web dashboard that scores website security headers.
@@ -59,6 +59,8 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK-EXT-AUDITOR](https://github.com/darkibrahim193-tech/dark-ext-auditor) — Browser Extension Permission Auditor: statically audits Chrome/Firefox extensions (folder, .crx, .xpi, .zip, batch, profile auto-scan), 159-permission knowledge base with plain-English explanations, risky-combination detector, static JS indicator scan, transparent 0–100 risk score, console/JSON/HTML reports; never runs extension code, fully offline, 39 tests passed (v4.0.2).
 - [QR CODE MALWARE SCANNER](https://github.com/darkibrahim193-tech/qr-code-malware-scanner) — Offline-first QR link checker: check the link before you open it. QR image scan (optional OpenCV/zbar), pasted link/QR text and batch file checks; WiFi/SMS/tel/mailto/geo/vCard/crypto payloads; brand-impersonation (bKash, Nagad, PayPal and more), shortener, download-extension, punycode and @-trick checks with a 0–100 risk score; optional authorized online redirect check (SSRF-guarded, headers only, never downloads or executes); 68 tests passed (v4.0.5).
 - [RUGSHIELD Pro](https://github.com/darkibrahim193-tech/rugshield-pro) — Smart Contract Rug-Pull Detector for EVM chains (Ethereum, BSC, Polygon, Arbitrum, Base, Optimism, Avalanche): 8 detection modules (source-code owner powers, bytecode, ownership, deployer intelligence, liquidity, holders, honeypot simulation), transparent 0–100 risk score with confidence and evidence-backed findings, console/JSON/HTML/Markdown/SARIF reports, batch scan and watch mode; strictly read-only, 56 tests passed, CI green on Ubuntu/Windows/macOS (v3.0.6).
+
+- [IoT-CAMERA-LEAK-FINDER](https://github.com/darkibrahim193-tech/iot-camera-leak-finder) — Defensive CCTV/IP camera exposure checker for your own network: ownership confirmation, LAN camera discovery (ARP, MAC vendor ID, mDNS, ONVIF), 12 camera ports, UPnP port-forward listing, Shodan/manual mobile-data external check, HTTP/RTSP login-prompt hints, 0–100 risk score with fix guide, console/JSON/HTML reports, IP masking and scan history; 56 tests passed (v3.2.0).
 
 ## Certifications
 
