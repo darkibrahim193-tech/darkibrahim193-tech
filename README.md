@@ -7,11 +7,17 @@
 **Cyber Security Expert & Bug Hunter**
 
 [![GitHub](https://img.shields.io/badge/GitHub-darkibrahim193--tech-black?logo=github)](https://github.com/darkibrahim193-tech)
+[![Facebook](https://img.shields.io/badge/Facebook-DARK%20IBRAHIM-1877F2?logo=facebook)](https://www.facebook.com/profile.php?id=61594594448616)
+[![Telegram](https://img.shields.io/badge/Telegram-%40Hunter__1B4H14-26A5E4?logo=telegram)](https://t.me/Hunter_1B4H14)
+[![Website](https://img.shields.io/badge/Website-darkibrahim193--tech.github.io-green)](https://darkibrahim193-tech.github.io/)
 
 ```
 Developer : DARK IBRAHIM
 Title     : Cyber Security Expert & Bug Hunter
 GitHub    : https://github.com/darkibrahim193-tech
+Facebook  : https://www.facebook.com/profile.php?id=61594594448616
+Telegram  : https://t.me/Hunter_1B4H14
+Website   : https://darkibrahim193-tech.github.io/
 ```
 
 </div>
@@ -52,6 +58,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [AI AGENT HONEYPOT](https://github.com/darkibrahim193-tech/ai-agent-honeypot) — Ghost tool trap & behavioral detector for autonomous AI agents by Developer KHALID BIN WALID: decoy ghost tools (CRITICAL), burst detection (HIGH), baseline novel-tool detection (MEDIUM), decoy honeytoken responses, redacted JSONL event log, optional fail-safe webhook alerts; fully offline, no token or API key needed, 28 tests passed (v3.0.0).
 - [DARK-EXT-AUDITOR](https://github.com/darkibrahim193-tech/dark-ext-auditor) — Browser Extension Permission Auditor: statically audits Chrome/Firefox extensions (folder, .crx, .xpi, .zip, batch, profile auto-scan), 159-permission knowledge base with plain-English explanations, risky-combination detector, static JS indicator scan, transparent 0–100 risk score, console/JSON/HTML reports; never runs extension code, fully offline, 39 tests passed (v4.0.2).
 - [QR CODE MALWARE SCANNER](https://github.com/darkibrahim193-tech/qr-code-malware-scanner) — Offline-first QR link checker: check the link before you open it. QR image scan (optional OpenCV/zbar), pasted link/QR text and batch file checks; WiFi/SMS/tel/mailto/geo/vCard/crypto payloads; brand-impersonation (bKash, Nagad, PayPal and more), shortener, download-extension, punycode and @-trick checks with a 0–100 risk score; optional authorized online redirect check (SSRF-guarded, headers only, never downloads or executes); 68 tests passed (v4.0.5).
+- [RUGSHIELD Pro](https://github.com/darkibrahim193-tech/rugshield-pro) — Smart Contract Rug-Pull Detector for EVM chains (Ethereum, BSC, Polygon, Arbitrum, Base, Optimism, Avalanche): 8 detection modules (source-code owner powers, bytecode, ownership, deployer intelligence, liquidity, holders, honeypot simulation), transparent 0–100 risk score with confidence and evidence-backed findings, console/JSON/HTML/Markdown/SARIF reports, batch scan and watch mode; strictly read-only, 56 tests passed, CI green on Ubuntu/Windows/macOS (v3.0.6).
 
 ## Certifications
 
@@ -67,6 +74,6 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 
 **DARK IBRAHIM — WE DEFEND, NOT DESTROY**
 
-GitHub: https://github.com/darkibrahim193-tech
+GitHub: https://github.com/darkibrahim193-tech · Facebook: https://www.facebook.com/profile.php?id=61594594448616 · Telegram: https://t.me/Hunter_1B4H14 · Website: https://darkibrahim193-tech.github.io/
 
 </div>
