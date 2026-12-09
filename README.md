@@ -7,7 +7,6 @@
 **Cyber Security Expert & Bug Hunter**
 
 [![GitHub](https://img.shields.io/badge/GitHub-darkibrahim193--tech-black?logo=github)](https://github.com/darkibrahim193-tech)
-[![Facebook](https://img.shields.io/badge/Facebook-DARK%20IBRAHIM-1877F2?logo=facebook)](https://www.facebook.com/profile.php?id=61594594448616)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Hunter__1B4H14-26A5E4?logo=telegram)](https://t.me/Hunter_1B4H14)
 [![Website](https://img.shields.io/badge/Website-darkibrahim193--tech.github.io-green)](https://darkibrahim193-tech.github.io/)
 
@@ -15,7 +14,6 @@
 Developer : DARK IBRAHIM
 Title     : Cyber Security Expert & Bug Hunter
 GitHub    : https://github.com/darkibrahim193-tech
-Facebook  : https://www.facebook.com/profile.php?id=61594594448616
 Telegram  : https://t.me/Hunter_1B4H14
 Website   : https://darkibrahim193-tech.github.io/
 ```
@@ -76,6 +74,6 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 
 **DARK IBRAHIM — WE DEFEND, NOT DESTROY**
 
-GitHub: https://github.com/darkibrahim193-tech · Facebook: https://www.facebook.com/profile.php?id=61594594448616 · Telegram: https://t.me/Hunter_1B4H14 · Website: https://darkibrahim193-tech.github.io/
+GitHub: https://github.com/darkibrahim193-tech · Telegram: https://t.me/Hunter_1B4H14 · Website: https://darkibrahim193-tech.github.io/
 
 </div>
