@@ -24,7 +24,7 @@ Website   : https://darkibrahim193-tech.github.io/
 
 I am a Cyber Security Expert & Bug Hunter. I build open-source security tools for education and authorized penetration testing only.
 
-## My Tools
+## My Tools (33)
 
 - [SSL-INSPECTOR](https://github.com/darkibrahim193-tech/ssl-inspector) — Professional SSL/TLS certificate checker for security researchers and bug hunters.
 - [PHISH-GUARD](https://github.com/darkibrahim193-tech/phish_guard) — Phishing URL detector and brand-impersonation checker.
@@ -60,13 +60,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 
 - [IoT-CAMERA-LEAK-FINDER](https://github.com/darkibrahim193-tech/iot-camera-leak-finder) — Defensive CCTV/IP camera exposure checker for your own network: ownership confirmation, LAN camera discovery (ARP, MAC vendor ID, mDNS, ONVIF), 12 camera ports, UPnP port-forward listing, Shodan/manual mobile-data external check, HTTP/RTSP login-prompt hints, 0–100 risk score with fix guide, console/JSON/HTML reports, IP masking, custom --ports list and scan history; 90 tests passed (v3.2.0).
 
-## Certifications
-
-[![OPSWAT Introduction to Critical Infrastructure Protection (ICIP)](icip-badge.jpg)](https://www.credly.com/badges/75bcf6df-4393-41c2-a984-3a5a952f038b)
-
-**OPSWAT Introduction to Critical Infrastructure Protection (ICIP)** — Earned the OPSWAT Introduction to Critical Infrastructure Protection (ICIP) credential, gaining foundational knowledge of critical infrastructure security, industrial control systems (ICS), and cybersecurity principles.
-
-[Verify this credential on Credly](https://www.credly.com/badges/75bcf6df-4393-41c2-a984-3a5a952f038b)
+- [DARK-WEBSCAN](https://github.com/darkibrahim193-tech/dark-webscan) — Red-team style website vulnerability scanner CLI: SQL injection detection (error-based, boolean-blind, time-based), XSS detection (reflected + DOM sink scan), security headers audit, recon and exposed-path checks, open redirect detection, SSL/TLS check, form auto-discovery with same-domain crawling, bulk target scan, colorized console summary plus JSON/HTML reports with severity, evidence and remediation; authorization confirmation gate, configurable rate limiting and proxy support; 25 tests passed, CI green on Python 3.9/3.12 (v3.5.0).
 
 ---
 
