@@ -34,7 +34,7 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK NETWORK SCANNER](https://github.com/darkibrahim193-tech/dark_network_scanner) — Network scanner and host discovery tool.
 - [DARK PROMPT STUDIO](https://github.com/darkibrahim193-tech/dark_prompt_studio) — AI prompt studio for security workflows.
 - [DARK IBRAHIM Bug Bounty Toolkit](https://github.com/darkibrahim193-tech/dark-ibrahim-toolkit) — Bug bounty hunting toolkit.
-- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v8.0.0 with 60 tools and 1530 automated tests — APK cryptographic signature verification (v1/v2/v3/v3.1), full AXML binary manifest parser, SSRF connection pinning.
+- [IBRAHIM SECURITY FRAMEWORK (ISF)](https://github.com/darkibrahim193-tech/ibrahim-security-framework) — All-in-one security framework, v8.0.0 with 60 tools and 1,662 automated tests — APK cryptographic signature verification (v1/v2/v3/v3.1), full AXML binary manifest parser, SSRF connection pinning.
 - [DARK IBRAHIM INSTA EYE](https://github.com/darkibrahim193-tech/dark-ibrahim-insta-eye) — Professional Instagram OSINT tool with 13 modules: profile intelligence, followers/following comparison, snapshot change tracking, TXT/JSON/CSV/HTML reports; Kali Linux Tested ✓ Verified, 61 tests passed, runs on Termux, NetHunter, Kali and Arch (v5.0.0).
 - [DARK IBRAHIM RECON SUITE Installer](https://github.com/darkibrahim193-tech/dark-ibrahim-recon-suite) — Kali/Ubuntu installer for the recon suite.
 - [DARK HTTP SECURITY HEADERS SCANNER](https://github.com/darkibrahim193-tech/dark-http-headers-scanner) — Web dashboard that scores website security headers.
