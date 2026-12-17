@@ -24,7 +24,7 @@ Website   : https://darkibrahim193-tech.github.io/
 
 I am a Cyber Security Expert & Bug Hunter. I build open-source security tools for education and authorized penetration testing only.
 
-## My Tools (34)
+## My Tools (35)
 
 - [SSL-INSPECTOR](https://github.com/darkibrahim193-tech/ssl-inspector) — Professional SSL/TLS certificate checker for security researchers and bug hunters.
 - [PHISH-GUARD](https://github.com/darkibrahim193-tech/phish_guard) — Phishing URL detector and brand-impersonation checker.
@@ -63,6 +63,8 @@ I am a Cyber Security Expert & Bug Hunter. I build open-source security tools fo
 - [DARK-WEBSCAN](https://github.com/darkibrahim193-tech/dark-webscan) — Red-team style website vulnerability scanner CLI: SQL injection detection (error-based, boolean-blind, time-based), XSS detection (reflected + DOM sink scan), security headers audit, recon and exposed-path checks, open redirect detection, SSL/TLS check, form auto-discovery with same-domain crawling, bulk target scan, colorized console summary plus JSON/HTML reports with severity, evidence and remediation; authorization confirmation gate, configurable rate limiting and proxy support; 25 tests passed, CI green on Python 3.9/3.12 (v3.5.0).
 
 - [DARK-RECON-FRAMEWORK](https://github.com/darkibrahim193-tech/dark-recon-framework) — Interactive CLI recon menu framework: 22 professional modules in one category menu — domain recon (DNS, WHOIS, subdomain enumeration), person/OSINT recon, target list generation, CIDR/list/single scanning, Nmap + safe NSE scripts, Nikto, IDOR comparison, SSL/TLS inspection, API/cloud/container security, OAuth/JWT review, open redirect and sensitive-leak checks, WAF fingerprinting, combined web & API posture score, XML parsing and payload generation; authorization confirmation gate, timestamped reports, pure Python standard library; 37 tests passed (v4.0.6).
+
+- [DARK-WA-SHIELD](https://github.com/darkibrahim193-tech/dark-wa-shield) — WhatsApp Privacy & Safety Auditor: defensive self-audit with privacy checklist, risk score, scam/phishing scanner, linked devices, 2FA and backup guides (v3.0.7).
 
 ---
 
